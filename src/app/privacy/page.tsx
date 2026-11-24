@@ -9,7 +9,7 @@ import { getDict } from "@/lib/lang";
  */
 export async function generateMetadata() { const ga = (await getDict()).lang === "ga"; return pageMeta(ga ? "Príobháideacht" : "Privacy", ga ? "Cé a choinníonn an méid a sheolann tú chuig Meitheal 2027, cad a tharlaíonn dó, cé eile a láimhseálann é, agus conas é a bhaint." : "Who holds what you send to Meitheal 2027, what happens to it, who else handles it, and how to take it back."); }
 
-const UPDATED = { en: "4 November 2026", ga: "4 Samhain 2026" };
+const UPDATED = { en: "24 November 2026", ga: "24 Samhain 2026" };
 const mail = <a href="mailto:hello@rawbyte.ie">hello@rawbyte.ie</a>;
 
 type Section = { h: string; p?: string; items?: string[] };
@@ -18,7 +18,7 @@ const TEXT: Record<"en" | "ga", { kicker: string; h1: string; lead: string; upda
     kicker: "Privacy · Príobháideacht", h1: "Privacy", updated: "Last changed",
     lead: "Who holds what you send to Meitheal 2027, what happens to it, who else handles it, and how to take it back. Plain words; ask if anything is unclear.",
     sections: [
-      { h: "Who holds it", p: "Meitheal 2027 is run by MemoryMantle Ireland Limited (CRO 817937), trading as RawByte, Derrycramph, Cavan, H12 C925. We are the controller of the stories and the details sent with them." },
+      { h: "Who holds it", p: "Meitheal 2027 is run by Rawbyte Limited (CRO 817937), Derrycramph, Cavan, H12 C925. Until 24 November 2026 the company was called MemoryMantle Ireland Limited. We are the controller of the stories and the details sent with them." },
       { h: "What we collect", items: [
         "The story: its title, heading and text, and a recording and up to four photographs if you add them.",
         "The teller's first name, decade of birth and relation to the collector. The collector's first name and age band, and the school and class if there is one.",
@@ -66,7 +66,7 @@ const TEXT: Record<"en" | "ga", { kicker: string; h1: string; lead: string; upda
     kicker: "Príobháideacht · Privacy", h1: "Príobháideacht", updated: "Athraithe go deireanach",
     lead: "Cé a choinníonn an méid a sheolann tú chuig Meitheal 2027, cad a tharlaíonn dó, cé eile a láimhseálann é, agus conas é a bhaint. I bhfocail shimplí; fiafraigh má tá aon rud doiléir.",
     sections: [
-      { h: "Cé a choinníonn é", p: "Is é MemoryMantle Ireland Limited (CRO 817937), ag trádáil mar RawByte, Derrycramph, Cavan, H12 C925, a reáchtálann Meitheal 2027. Is sinne rialaitheoir na scéalta agus na sonraí a sheoltar leo." },
+      { h: "Cé a choinníonn é", p: "Is é Rawbyte Limited (CRO 817937), Derrycramph, Cavan, H12 C925, a reáchtálann Meitheal 2027. MemoryMantle Ireland Limited an t-ainm a bhí ar an gcuideachta go dtí an 24 Samhain 2026. Is sinne rialaitheoir na scéalta agus na sonraí a sheoltar leo." },
       { h: "Cad a bhailímid", items: [
         "An scéal: a theideal, a cheannteideal agus a théacs, agus taifeadadh agus suas le ceithre ghrianghraf má chuireann tú leis iad.",
         "Céadainm an scéalaí, na deich mbliana inar rugadh é nó í agus a ghaol nó a gaol leis an mbailitheoir. Céadainm agus aoisghrúpa an bhailitheora, agus an scoil agus an rang más ann dóibh.",

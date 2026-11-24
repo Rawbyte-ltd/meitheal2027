@@ -14,7 +14,7 @@ memories, some of which may touch on health, religion or politics.
 
 ### 1. Who is responsible
 
-- **Controller:** MemoryMantle Ireland Ltd (CRO 817937), trading as RawByte, Derrycramph, Cavan, H12 C925.
+- **Controller:** Rawbyte Limited (CRO 817937; called MemoryMantle Ireland Limited until 24 November 2026), Derrycramph, Cavan, H12 C925.
 - **Contact:** hello@rawbyte.ie.
 - **Data protection lead:** [name].
 
@@ -86,7 +86,7 @@ Assessed by [name], [date]. Review before the national launch and every year aft
 
 A one-page agreement a principal can sign. **Draft.**
 
-**Between** MemoryMantle Ireland Ltd, trading as RawByte ("Meitheal 2027"), and [school name, roll number] ("the school").
+**Between** Rawbyte Limited ("Meitheal 2027"), and [school name, roll number] ("the school").
 
 1. **What the school does.** Lets pupils take part in Meitheal 2027 as a class project; sends home the parents' note
    (meitheal2027.ie/schools); nominates the teacher who reviews the class's stories.

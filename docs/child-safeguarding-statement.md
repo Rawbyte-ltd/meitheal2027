@@ -8,7 +8,7 @@ before using it, and replace everything in square brackets.
 ---
 
 **Meitheal 2027**
-MemoryMantle Ireland Ltd, trading as RawByte, Derrycramph, Cavan, H12 C925. hello@rawbyte.ie
+Rawbyte Limited (called MemoryMantle Ireland Limited until 24 November 2026), Derrycramph, Cavan, H12 C925. hello@rawbyte.ie
 
 ### 1. The service
 
@@ -61,7 +61,7 @@ Protection and Welfare of Children* (2017) and the Children First Act 2015.
 
 This statement is reviewed every two years, or sooner after any incident. Next review: [date].
 
-Signed: ____________________ for MemoryMantle Ireland Ltd Date: ________
+Signed: ____________________ for Rawbyte Limited Date: ________
 
 Once signed, this statement is given to every school and partner, and published on meitheal2027.ie. (Not yet: the
 names above are still to be filled in, 5 November 2026.)
