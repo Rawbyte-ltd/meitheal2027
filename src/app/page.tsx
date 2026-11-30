@@ -57,7 +57,7 @@ export default async function Home() {
       </section>
 
       <section className="wrap">
-        {s.stories === 0 && s.examples > 0 ? <p className="notice">{h.firstYet(s.examples)}</p> : <div className="grid stats">
+        {s.stories === 0 ? <p className="notice">{h.firstYet}</p> : <div className="grid stats">
           <div className="card"><div className="stat">{num(s.stories)}<small>{h.stats.stories}</small></div></div>
           <div className="card"><div className="stat">{num(s.townlands)}<small>{h.stats.townlands}</small></div></div>
           <div className="card"><div className="stat">{num(s.audio)}<small>{h.stats.audio}</small></div></div>

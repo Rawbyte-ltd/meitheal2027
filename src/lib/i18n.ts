@@ -110,7 +110,7 @@ const en = {
     addRec: "Add a recording", addPhoto: "Add a photograph",
     worldA: "The world they ", worldEm: "remember", world: "The turf, the fair, the walk to school. Your grandparents grew up closer to these pictures than to ours. Ask them what is missing from them.",
     latest: "Latest from the copybooks", examplesH: "Examples from the 1937 Schools' Collection",
-    firstYet: (n: number) => `The first stories are on their way. Until they are read and published, the ${n} below are from the 1937–38 Schools' Collection, to show what a story looks like. They are marked 1937 and are not counted as Meitheal's.`, all: "All stories", how: "How it works",
+    firstYet: "The first stories are on their way. Add one from your own townland and it will be among the first on the map.", all: "All stories", how: "How it works",
     steps: [
       ["1. Pick a heading", "The headings the children were given in 1937, the ones ninety years adds, or one of your own."],
       ["2. Sit down and listen", "Record on the phone, take a photograph of the thing itself, or write it down in their words. Ten minutes is plenty. First names only."],
@@ -225,7 +225,7 @@ const ga: Dict = {
     addRec: "Cuir taifeadadh isteach", addPhoto: "Cuir grianghraf isteach",
     worldA: "An saol a bhfuil ", worldEm: "cuimhne acu air", world: "An mhóin, an t-aonach, an siúl ar scoil. D'fhás do sheantuismitheoirí aníos níos gaire do na pictiúir seo ná dár saolna. Fiafraigh díobh cad atá in easnamh orthu.",
     latest: "Is déanaí ó na cóipleabhair", examplesH: "Samplaí ó Bhailiúchán na Scol 1937",
-    firstYet: (n: number) => `Tá na chéad scéalta ar an mbealach. Go dtí go léitear agus go bhfoilsítear iad, is ó Bhailiúchán na Scol 1937–38 na ${n} thíos, le taispeáint cén chuma atá ar scéal. Tá 1937 orthu agus ní áirítear iad mar chuid de Mheitheal.`, all: "Na scéalta ar fad", how: "Conas a oibríonn sé",
+    firstYet: "Tá na chéad scéalta ar an mbealach. Cuir ceann isteach ó do bhaile fearainn féin agus beidh sé i measc na gcéad cheann ar an léarscáil.", all: "Na scéalta ar fad", how: "Conas a oibríonn sé",
     steps: [
       ["1. Roghnaigh ceannteideal", "Na ceannteidil a tugadh do na páistí in 1937, na cinn a chuireann nócha bliain leo, nó ceann de do chuid féin."],
       ["2. Suigh síos agus éist", "Taifead ar an bhfón, tóg grianghraf den rud féin, nó scríobh síos é ina bhfocail féin. Is leor deich nóiméad. Céadainmneacha amháin."],
