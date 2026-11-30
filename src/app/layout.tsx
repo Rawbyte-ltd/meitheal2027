@@ -21,7 +21,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang={lang === "ga" ? "ga" : "en-IE"}>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={ldJson({ "@context": "https://schema.org", "@graph": [
-          { "@type": "WebSite", "@id": `${SITE}/#site`, url: SITE, name: "Meitheal 2027", alternateName: "Meitheal 2027: the Schools' Collection, done again", inLanguage: ["en-IE", "ga"], description: t.meta.description, publisher: { "@id": `${SITE}/#rawbyte` } },
+          { "@type": "WebSite", "@id": `${SITE}/#site`, url: SITE, name: "Meitheal 2027", alternateName: "Meitheal 2027: children collect their elders' stories, as in 1937", inLanguage: ["en-IE", "ga"], description: t.meta.description, publisher: { "@id": `${SITE}/#rawbyte` } },
           { "@type": "Organization", "@id": `${SITE}/#rawbyte`, name: "RawByte", url: "https://rawbyte.ie", address: { "@type": "PostalAddress", addressLocality: "Cavan", addressCountry: "IE" } },
         ] })} />
         <header className="top">

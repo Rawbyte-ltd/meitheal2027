@@ -172,7 +172,7 @@ class S {
   String get yourName => 'Your first name';
   String get yourEmail => 'Your email (optional, never published)';
   String get emailHint => 'So we can tell you when it is on the map';
-  String consent(String teller) => 'I am an adult. ${teller.isEmpty ? 'The teller' : teller} knows this will be published with their first name, decade of birth and townland, and is happy with that. The child who collected it is named by first name, age band and school, if there is one. No living person is named by surname and nobody is photographed without agreeing. It is checked by machine and read by a person before anything is public. It may be offered to the National Folklore Collection and kept for a hundred years. How we look after it: meitheal2027.ie/privacy';
+  String consent(String teller) => 'I am an adult. ${teller.isEmpty ? 'The teller' : teller} knows this will be published with their first name, decade of birth and townland, and is happy with that. The child who collected it is named by first name, age band and school, if there is one. No living person is named by surname and nobody is photographed without agreeing. It is checked by machine and read by a person before anything is public. It is kept as part of the Meitheal 2027 collection until the family removes it. How we look after it: meitheal2027.ie/privacy';
 
   // Stories
   String get theStories => 'The stories';

@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: Promise<{ co: strin
   const { co } = await params; const name = COUNTIES.find(c => c.toLowerCase() === decodeURIComponent(co).toLowerCase()); if (!name) return {};
   const [{ lang }, any] = await Promise.all([getDict(), listStories({ county: name, limit: 1 })]), of = coOf(name, lang);
   return unlessEmpty(lang === "ga"
-    ? pageMeta(`Béaloideas agus scéalta as ${of}`, `Scéalta a bhailigh páistí óna seanóirí in ${of}, baile fearainn ar bhaile fearainn, do Mheitheal 2027: Bailiúchán na Scol 1937 arís, nócha bliain ina dhiaidh.`)
-    : pageMeta(`Folklore and stories from ${of}`, `Stories children collected from their elders in ${of}, townland by townland, for Meitheal 2027: the 1937 Schools' Collection done again, ninety years on.`), any.length > 0);
+    ? pageMeta(`Béaloideas agus scéalta as ${of}`, `Scéalta a bhailigh páistí óna seanóirí in ${of}, baile fearainn ar bhaile fearainn, do Mheitheal 2027, nócha bliain i ndiaidh Bhailiúchán na Scol 1937.`)
+    : pageMeta(`Folklore and stories from ${of}`, `Stories children collected from their elders in ${of}, townland by townland, for Meitheal 2027, ninety years after the 1937 Schools' Collection.`), any.length > 0);
 }
 
 export default async function CountyPage({ params }: { params: Promise<{ co: string }> }) {

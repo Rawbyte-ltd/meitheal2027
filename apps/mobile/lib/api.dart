@@ -38,7 +38,7 @@ class Collection {
 }
 
 const collections = [
-  Collection('schools', "The Schools' Collection 2027", 'Collected by children from their elders, as in 1937.', null),
+  Collection('schools', "The Children's Collection 2027", 'Collected by children from their elders, as in 1937.', null),
   Collection('main', 'The Main Collection', 'Collected by adults: families, societies, sheds, retirement groups.', null),
   Collection('photo', 'The Photographic Collection', 'A photograph of a thing or a place with the story behind it.', 'photo'),
   Collection('audio', 'The Audio Collection', 'The voice itself, with a short note of what is on it.', 'audio'),

@@ -4,6 +4,7 @@ import { getDict } from "@/lib/lang";
 import { schoolList } from "@/lib/stories";
 import { TOPICS } from "@/lib/topics";
 import PrintGroup from "./PrintGroup";
+import Independent from "../Independent";
 export const dynamic = "force-dynamic";
 export async function generateMetadata() { const ga = (await getDict()).lang === "ga"; return pageMeta(ga ? "Pacáiste do scoileanna" : "Schools pack: a folklore project for primary classes", ga ? "Tionscadal béaloidis do ranganna bunscoile, saor in aisce: bailíonn na páistí scéalta óna seanóirí faoi cheannteidil 1937, agus ceadaíonn an múinteoir iad." : "A free folklore project for primary classes: pupils collect stories from older relatives under the 1937 Schools' Collection headings, and the teacher approves them. Fits SESE and oral language."); }
 
@@ -19,11 +20,11 @@ const TEXT = {
       ["The week.", "The interview. Ten minutes, phone recording if the elder agrees, notes if not."],
       ["Day 8 and 9.", "Write it up in the teller's words, 150 to 600 words. Irish or English. Read it back to the teller."],
       ["Day 10.", <>Type them in at <b>meitheal2027.ie/submit</b> with the school name, or the teacher does it in one sitting. An adult ticks consent on each. The school then appears on the map.</>],
-      ["After.", "Every family gets a keeper link and can print their story. The whole class set is offered to the National Folklore Collection."],
+      ["After.", "Every family gets a keeper link and can print their story. The teacher can print the whole class set as a copybook."],
     ] as [string, React.ReactNode][],
     curriculum: "Curriculum: SESE History (local studies, oral history), SPHE (myself and the wider world), Gaeilge, and the new Senior Cycle's additional assessment components for schools taking it further.",
     note: "Note home to parents",
-    noteBody: "Dear parent or guardian, our class is taking part in Meitheal 2027, a repeat of the 1937 Schools' Folklore Collection. Your child will ask an older relative or neighbour to tell one story under a heading from the original scheme, and write it down in the teller's own words. Stories are published online with first names only, the teller's decade of birth and the townland, after a person has read them, and are offered to the National Folklore Collection to be kept for a hundred years. No surnames, addresses or health details are recorded. If you or the teller would rather it was not online, talk to the teacher. You can remove it at any time using the family link. Please sign below if you are happy for your child to take part and for the story to be published.",
+    noteBody: "Dear parent or guardian, our class is taking part in Meitheal 2027, an independent project modelled on the 1937 Schools' Folklore Collection. Your child will ask an older relative or neighbour to tell one story under a heading from the original scheme, and write it down in the teller's own words. Stories are published online with first names only, the teller's decade of birth and the townland, after a person has read them. No surnames, addresses or health details are recorded. If you or the teller would rather it was not online, talk to the teacher. You can remove it at any time using the family link. Please sign below if you are happy for your child to take part and for the story to be published.",
     signed: "Signed:", tellerName: "Teller's first name:", date: "Date:",
     headings: "The headings", cols: ["Heading", "As Gaeilge", "Ask", "Era"], taking: "Schools taking part",
     hand: "Want a hand?", handBody: "We will come to the school, or do a video call with the class, and we can print a bound copybook of the class set for the school library.",
@@ -39,11 +40,11 @@ const TEXT = {
       ["An tseachtain.", "An t-agallamh. Deich nóiméad, taifeadadh ar an bhfón má aontaíonn an seanduine, nótaí mura n-aontaíonn."],
       ["Lá 8 agus 9.", "Scríobh suas é i bhfocail an scéalaí, 150 go 600 focal. Gaeilge nó Béarla. Léigh ar ais don scéalaí é."],
       ["Lá 10.", <>Clóscríobh isteach iad ag <b>meitheal2027.ie/submit</b> le hainm na scoile, nó déanann an múinteoir é in aon suí amháin. Cuireann duine fásta tic sa bhosca toilithe ar gach ceann. Ansin bíonn an scoil ar an léarscáil.</>],
-      ["Ina dhiaidh.", "Faigheann gach teaghlach nasc príobháideach agus is féidir leo a scéal a phriontáil. Tairgtear sraith iomlán an ranga do Chnuasach Bhéaloideas Éireann."],
+      ["Ina dhiaidh.", "Faigheann gach teaghlach nasc príobháideach agus is féidir leo a scéal a phriontáil. Is féidir leis an múinteoir sraith iomlán an ranga a phriontáil mar chóipleabhar."],
     ],
     curriculum: "Curaclam: Stair OSCE (staidéar áitiúil, stair bhéil), OSPS (mé féin agus an domhan mór), Gaeilge, agus comhpháirteanna measúnachta breise na Sraithe Sinsearaí nua do scoileanna a théann níos faide leis.",
     note: "Nóta abhaile chuig tuismitheoirí",
-    noteBody: "A thuismitheoir nó a chaomhnóir, a chara, tá ár rang ag glacadh páirte i Meitheal 2027, athdhéanamh ar Bhailiúchán Béaloideasa na Scol 1937. Iarrfaidh do pháiste ar ghaol nó ar chomharsa níos sine scéal amháin a insint faoi cheannteideal ón mbunscéim, agus scríobhfaidh sé nó sí síos é i bhfocail an scéalaí féin. Foilsítear na scéalta ar líne le céadainmneacha amháin, na deich mbliana inar rugadh an scéalaí agus an baile fearainn, tar éis do dhuine iad a léamh, agus tairgtear iad do Chnuasach Bhéaloideas Éireann le coinneáil ar feadh céad bliain. Ní thaifeadtar sloinnte, seoltaí ná sonraí sláinte. Mura mian leatsa nó leis an scéalaí é a bheith ar líne, labhair leis an múinteoir. Is féidir leat é a bhaint tráth ar bith le nasc an teaghlaigh. Sínigh thíos, le do thoil, má tá tú sásta go nglacfaidh do pháiste páirt agus go bhfoilseofar an scéal.",
+    noteBody: "A thuismitheoir nó a chaomhnóir, a chara, tá ár rang ag glacadh páirte i Meitheal 2027, tionscadal neamhspleách atá bunaithe ar Bhailiúchán Béaloideasa na Scol 1937. Iarrfaidh do pháiste ar ghaol nó ar chomharsa níos sine scéal amháin a insint faoi cheannteideal ón mbunscéim, agus scríobhfaidh sé nó sí síos é i bhfocail an scéalaí féin. Foilsítear na scéalta ar líne le céadainmneacha amháin, na deich mbliana inar rugadh an scéalaí agus an baile fearainn, tar éis do dhuine iad a léamh. Ní thaifeadtar sloinnte, seoltaí ná sonraí sláinte. Mura mian leatsa nó leis an scéalaí é a bheith ar líne, labhair leis an múinteoir. Is féidir leat é a bhaint tráth ar bith le nasc an teaghlaigh. Sínigh thíos, le do thoil, má tá tú sásta go nglacfaidh do pháiste páirt agus go bhfoilseofar an scéal.",
     signed: "Sínithe:", tellerName: "Céadainm an scéalaí:", date: "Dáta:",
     headings: "Na ceannteidil", cols: ["Ceannteideal", "In English", "Fiafraigh", "Ré"], taking: "Scoileanna atá páirteach",
     hand: "Ar mhaith leat cabhair?", handBody: "Tiocfaimid chuig an scoil, nó déanfaimid glao físe leis an rang, agus is féidir linn cóipleabhar ceangailte de shraith an ranga a phriontáil do leabharlann na scoile.",
@@ -58,6 +59,7 @@ export default async function Schools() {
         <div className="kicker">{x.kicker}</div>
         <h1>{x.h1a}<em>{x.h1em}</em></h1>
         <p className="lead">{x.lead}</p>
+        <Independent lang={lang} />
         <p><PrintGroup group="teachers" label={x.printTeachers} /></p>
       </section>
       <section className="copybook" data-pg="teachers">

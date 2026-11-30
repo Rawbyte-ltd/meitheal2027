@@ -8,7 +8,7 @@ export const contentType = "image/png";
 
 export default async function Image({ params }: { params: Promise<{ id: string }> }) {
   const s = await getStory((await params).id);
-  if (!s || s.status !== "approved") return copybook({ kicker: "Meitheal 2027", year: "2027", title: "Ask them before the stories go.", line: "The 1937 Schools' Collection, done again." });
+  if (!s || s.status !== "approved") return copybook({ kicker: "Meitheal 2027", year: "2027", title: "Ask them before the stories go.", line: "Inspired by the 1937 Schools' Collection." });
   const old = Boolean(s.source_url);
   const told = s.teller_name && s.teller_name !== "Name not given" ? `Told by ${s.teller_name}, ` : "";
   return copybook({

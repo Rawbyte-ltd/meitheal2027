@@ -1,3 +1,4 @@
+import Independent from "./Independent";
 import Photo from "./Photo";
 import StoryCard from "./StoryCard";
 import { COLLECTIONS } from "@/lib/collections";
@@ -26,6 +27,10 @@ export default async function Home() {
           <Photo k="school" lang={lang} tilt={-2.5} eager sizes="(max-width: 860px) 92vw, 520px" />
           <Photo k="doorway" lang={lang} tilt={3} className="second" sizes="(max-width: 860px) 45vw, 240px" />
         </div>
+      </section>
+
+      <section className="wrap" style={{ paddingTop: 0, paddingBottom: 0 }}>
+        <Independent lang={lang} />
       </section>
 
       <section className="wrap">

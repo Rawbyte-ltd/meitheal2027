@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!c) return {};
   const any = await listStories({ collection: c.slug, limit: 1 });
   const name = lang === "ga" ? c.ga : c.name;
-  return unlessEmpty(pageMeta(name, lang === "ga" ? `${name}: cuid de Mheitheal 2027, Bailiúchán na Scol arís.` : `${name}: part of Meitheal 2027, the Schools' Collection done again.`), any.length > 0);
+  return unlessEmpty(pageMeta(name, lang === "ga" ? `${name}: cuid de Mheitheal 2027.` : `${name}: part of Meitheal 2027.`), any.length > 0);
 }
 
 export default async function CollectionPage({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<{ page?: string }> }) {

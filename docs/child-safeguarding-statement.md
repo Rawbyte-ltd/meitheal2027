@@ -13,8 +13,8 @@ Rawbyte Limited (called MemoryMantle Ireland Limited until 24 November 2026), De
 ### 1. The service
 
 Meitheal 2027 is a free website and phone app where children, with an adult's consent, record or write down a story
-told by an older relative or neighbour. Stories are read by a teacher or a vetted reader before they are published, and
-the collection is offered to the National Folklore Collection. Our people may visit schools to run sessions with classes.
+told by an older relative or neighbour. Stories are read by a teacher or a vetted reader before they are published.
+Meitheal 2027 is an independent project and is not affiliated with the National Folklore Collection. Our people may visit schools to run sessions with classes.
 We do not run unsupervised activities with children.
 
 ### 2. Our commitment

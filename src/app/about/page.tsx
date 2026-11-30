@@ -1,7 +1,8 @@
 import { pageMeta } from "@/lib/seo";
 import { getDict } from "@/lib/lang";
+import Independent from "../Independent";
 
-export async function generateMetadata() { const ga = (await getDict()).lang === "ga"; return pageMeta(ga ? "Faoi Mheitheal 2027" : "About Meitheal 2027", ga ? "Cén fáth Bailiúchán na Scol a dhéanamh arís, nócha bliain ina dhiaidh: cé atá taobh thiar de, conas a léitear gach scéal, agus cá rachaidh an bailiúchán." : "Why do the 1937 Schools' Collection again, ninety years on: who is behind it, how every story is read, and where the collection goes."); }
+export async function generateMetadata() { const ga = (await getDict()).lang === "ga"; return pageMeta(ga ? "Faoi Mheitheal 2027" : "About Meitheal 2027", ga ? "Cén fáth scéalta a bhailiú arís, nócha bliain i ndiaidh Bhailiúchán na Scol: cé atá taobh thiar de, conas a léitear gach scéal, agus cá rachaidh an bailiúchán." : "Why collect again, ninety years after the 1937 Schools' Collection: who is behind it, how every story is read, and where the collection goes."); }
 
 const mail = <a href="mailto:hello@rawbyte.ie">hello@rawbyte.ie</a>;
 
@@ -22,13 +23,13 @@ const TEXT = {
       "Nothing is public until a person has read it. The family holds a keeper link that shows, prints and removes the story at any time, no questions asked.",
       "Recordings are stored privately and played only from the public story page once approved, or from the keeper page.",
       "Anyone can flag a story. Two flags take it off the map until it is read again.",
-      "The collection is offered, with the consent given above, to the National Folklore Collection at UCD for permanent preservation. Until that is agreed, we hold it. Machine checks run on it before a person reads it, some of them outside the EU; the privacy page says who handles what, and where.",
+      "Meitheal 2027 (RawByte) holds the collection, and a story stays in it until the family removes it. Machine checks run on it before a person reads it, some of them outside the EU; the privacy page says who handles what, and where.",
     ],
     questions: "Questions or removal requests:", full: "The full privacy notice",
     free: "Free, and funded how",
-    freeBody: "Taking part costs nothing and never will, for families, schools or community groups. The project is seeking support under the Heritage Council's Community Heritage Grant (Digital Heritage, Access and Storytelling), the Creative Ireland Creative Communities programme and Foras na Gaeilge, and partnership with the National Folklore Collection, the Department of Education and the CSO's Census 2027 schools programme. If a printed, bound copybook of a family's or a school's stories is ever offered, it will be a one-off at cost, and the stories themselves stay free.",
+    freeBody: "Taking part costs nothing and never will, for families, schools or community groups. The project is seeking support under the Heritage Council's Community Heritage Grant (Digital Heritage, Access and Storytelling), the Creative Ireland Creative Communities programme and Foras na Gaeilge. If a printed, bound copybook of a family's or a school's stories is ever offered, it will be a one-off at cost, and the stories themselves stay free.",
     credits: "Credits",
-    creditsBody: "Built by RawByte in Co. Cavan. Townland names from townlands.ie (OpenStreetMap contributors, ODbL) and Logainm. Map tiles by OpenFreeMap. Archive photographs from the National Library of Ireland on The Commons. The 1937 headings are adapted from the National Folklore Collection's Schools' Collection topic list. Not affiliated with UCD, the Department of Education or dúchas.ie.",
+    creditsBody: "Built by RawByte in Co. Cavan. Townland names from townlands.ie (OpenStreetMap contributors, ODbL) and Logainm. Map tiles by OpenFreeMap. Archive photographs from the National Library of Ireland on The Commons. The 1937 headings are adapted from the topic list of the Schools' Collection, which is held by the National Folklore Collection at UCD.",
   },
   ga: {
     kicker: "Faoin tionscadal", h1a: "Cén fáth ", h1em: "arís", h1b: ", agus cén fáth anois",
@@ -46,13 +47,13 @@ const TEXT = {
       "Níl aon rud poiblí go dtí go léann duine é. Bíonn nasc príobháideach ag an teaghlach a thaispeánann, a phriontálann agus a bhaineann an scéal tráth ar bith, gan cheist.",
       "Stóráiltear taifeadtaí go príobháideach agus ní sheinntear iad ach ó leathanach poiblí an scéil nuair a cheadaítear é, nó ón leathanach príobháideach.",
       "Is féidir le duine ar bith bratach a chur ar scéal. Baineann dhá bhratach den léarscáil é go dtí go léitear arís é.",
-      "Tairgtear an bailiúchán, leis an toiliú thuas, do Chnuasach Bhéaloideas Éireann in UCD le caomhnú go buan. Go dtí go n-aontaítear é sin, coinnímidne é. Ritheann seiceálacha meaisín air sula léann duine é, cuid acu lasmuigh den AE; deir an leathanach príobháideachta cé a láimhseálann cad, agus cá háit.",
+      "Is é Meitheal 2027 (RawByte) a choinníonn an bailiúchán, agus fanann scéal ann go dtí go mbaineann an teaghlach é. Ritheann seiceálacha meaisín air sula léann duine é, cuid acu lasmuigh den AE; deir an leathanach príobháideachta cé a láimhseálann cad, agus cá háit.",
     ],
     questions: "Ceisteanna nó iarratais ar bhaint:", full: "An fógra príobháideachta iomlán",
     free: "Saor in aisce, agus maoinithe conas",
-    freeBody: "Níl aon chostas ar pháirt a ghlacadh agus ní bheidh go deo, do theaghlaigh, do scoileanna ná do ghrúpaí pobail. Tá an tionscadal ag lorg tacaíochta faoi Dheontas Oidhreachta Pobail na Comhairle Oidhreachta (Oidhreacht Dhigiteach, Rochtain agus Scéalaíocht), clár Pobail Chruthaitheacha Éire Ildánach agus Foras na Gaeilge, agus comhpháirtíocht le Cnuasach Bhéaloideas Éireann, leis an Roinn Oideachais agus le clár scoileanna Dhaonáireamh 2027 na Príomh-Oifige Staidrimh. Má thairgtear cóipleabhar priontáilte ceangailte de scéalta teaghlaigh nó scoile riamh, is ar phraghas costais a bheidh sé, agus fanfaidh na scéalta féin saor in aisce.",
+    freeBody: "Níl aon chostas ar pháirt a ghlacadh agus ní bheidh go deo, do theaghlaigh, do scoileanna ná do ghrúpaí pobail. Tá an tionscadal ag lorg tacaíochta faoi Dheontas Oidhreachta Pobail na Comhairle Oidhreachta (Oidhreacht Dhigiteach, Rochtain agus Scéalaíocht), clár Pobail Chruthaitheacha Éire Ildánach agus Foras na Gaeilge. Má thairgtear cóipleabhar priontáilte ceangailte de scéalta teaghlaigh nó scoile riamh, is ar phraghas costais a bheidh sé, agus fanfaidh na scéalta féin saor in aisce.",
     credits: "Buíochas",
-    creditsBody: "Tógtha ag RawByte i gCo. an Chabháin. Ainmneacha na mbailte fearainn ó townlands.ie (rannpháirtithe OpenStreetMap, ODbL) agus ó Logainm. Tíleanna léarscáile ó OpenFreeMap. Seanghrianghraif ó Leabharlann Náisiúnta na hÉireann (The Commons). Tá ceannteidil 1937 bunaithe ar liosta ábhar Bhailiúchán na Scol de chuid Chnuasach Bhéaloideas Éireann. Níl baint aige le UCD, leis an Roinn Oideachais ná le dúchas.ie.",
+    creditsBody: "Tógtha ag RawByte i gCo. an Chabháin. Ainmneacha na mbailte fearainn ó townlands.ie (rannpháirtithe OpenStreetMap, ODbL) agus ó Logainm. Tíleanna léarscáile ó OpenFreeMap. Seanghrianghraif ó Leabharlann Náisiúnta na hÉireann (The Commons). Tá ceannteidil 1937 bunaithe ar liosta ábhar Bhailiúchán na Scol, atá i seilbh Chnuasach Bhéaloideas Éireann in UCD.",
   },
 };
 
@@ -64,6 +65,7 @@ export default async function About() {
         <div className="kicker">{x.kicker}</div>
         <h1>{x.h1a}<em>{x.h1em}</em>{x.h1b}</h1>
         <p className="lead">{x.lead}</p>
+        <Independent lang={lang} />
       </section>
       <section>
         <h2>{x.what}</h2>

@@ -1,6 +1,6 @@
 # Meitheal 2027
 
-The Schools' Collection, done again. In 1937 a hundred thousand Irish schoolchildren wrote down their grandparents' stories under a set of headings, townland by townland. Ninety years on, children record or write a story from an elder, pick the townland, an adult consents, a person reads it, and it goes on the map. Free for every family and school; the collection is offered to the National Folklore Collection.
+An independent project, inspired by the 1937 Schools' Collection and not affiliated with the National Folklore Collection. In 1937 a hundred thousand Irish schoolchildren wrote down their grandparents' stories under a set of headings, townland by townland. Ninety years on, children record or write a story from an elder, pick the townland, an adult consents, a person reads it, and it goes on the map. Free for every family and school; the collection is offered to the National Folklore Collection.
 
 Web app in Next.js 16 with Postgres (this repo). Flutter client in `apps/mobile`. The hand-off plan is `docs/handoff.md` and the runbook is `docs/runbook.md`.
 

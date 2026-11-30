@@ -11,18 +11,19 @@ teachers read and selected and the Commission archived; the software has to make
 
 | | A. Give it to a public body | B. Sell it | C. Keep hosting, hand off the reading |
 |---|---|---|---|
-| Who | Gaois (DCU) with the National Folklore Collection; or Cavan County Council library and heritage service | An educational publisher, a heritage or genealogy company, a university, or a council through procurement | Rawbyte hosts; teachers approve their own classes; county readers do the rest |
+| Who | A public body other than the NFC (which declined on 30 Nov 2026); or Cavan County Council library and heritage service | An educational publisher, a heritage or genealogy company, a university, or a council through procurement | Rawbyte hosts; teachers approve their own classes; county readers do the rest |
 | Money | A fixed-fee handover contract: roles build, hand-over pack, 3 to 6 months of support. Under €50k on three quotes, under €5k on one | A small sum plus a support contract. The value is the idea, the timing and a working product | A yearly fee per county for hosting and support |
 | You keep | Credit, reuse of the code, nothing to run | Money and credit | Ownership, an hour or two a week of flags and fixes |
 | Risk | Slow decisions; start now for a spring answer | A buyer may not appear | The roles build must come first |
 
-Recommendation: aim for A with Gaois and the NFC, run C in Cavan meanwhile so the demonstration happens either way,
+**30 November 2026: the National Folklore Collection (UCD) wrote that it is not seeking external solutions, will not engage further, and does not endorse or affiliate with the site. Do not approach the NFC again; path A means another public body.**
+
+Recommendation: aim for A, run C in Cavan meanwhile so the demonstration happens either way,
 keep B as the fallback. All three need the roles build and the hand-over pack first.
 
 What transfers in any path: copyright in the code (the AGPL keeps the code open; it does not stop a transfer of
 copyright, name, domain or accounts), the Meitheal 2027 name and domain, the Flutter app and its store listings (the Apple and Google developer accounts are Kevin Van Haesendonck's, so the app transfer needs his agreement), the hosting
-accounts, and the stories with their consent records. The consent terms travel with the stories: archive copy to the
-NFC, removal on request, first names only.
+accounts, and the stories with their consent records. The consent terms travel with the stories: removal on request, first names only.
 
 ## Phase 0: before the demonstration school (done 12 October 2026)
 

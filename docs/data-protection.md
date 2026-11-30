@@ -28,7 +28,7 @@ memories, some of which may touch on health, religion or politics.
 | A recording of the teller's voice, photographs of things and places | the collector | part of the story | as the story |
 | A machine transcript of the recording | made by the service | to check the recording for problems, and as a first draft for the family to correct | as the story; not public (shown only on the family's private page and the desk) |
 | The written-out text of the recording | the family, or a teacher or reader at the desk | so a recorded story can be read and printed in the class copybook | as the story; public only once a person at the desk has read that version |
-| The copybook-only choice | the adult, through the teacher | the story goes in the class copybook and the NFC export (marked not for online use), and not on the website | as the story; the family asks the teacher to change it |
+| The copybook-only choice | the adult, through the teacher | the story goes in the class copybook and the archive export (marked not for online use), and not on the website | as the story; the family asks the teacher to change it |
 | Consenting adult's first name, the consent tick, and which consent wording and language they saw (`consent_version`, from 4 Nov 2026) | the adult | proof of consent | as the story |
 | Consenting adult's email (optional) | the adult | to resend the private link | deleted when the story is removed |
 | A hash of the sender's IP address | automatic | rate limiting | as the story; not public |
@@ -57,7 +57,7 @@ Not collected, by design: surnames, addresses, dates of birth, health details, p
 | OpenFreeMap | map tiles, fetched by the visitor's browser on /map; sees the visitor's IP address, no story data | [check] |
 
 Action: confirm each processor's data processing terms and the transfer mechanism for Cloudflare Workers AI and Anthropic.
-If a school or the NFC asks for EU-only processing, the checks can be turned off (`CLOUDFLARE_AI_TOKEN`, `ANTHROPIC_API_KEY`)
+If a school asks for EU-only processing, the checks can be turned off (`CLOUDFLARE_AI_TOKEN`, `ANTHROPIC_API_KEY`)
 and every story is still read by a person.
 
 ### 5. Risks and what reduces them
@@ -75,8 +75,7 @@ and every story is still read by a person.
 ### 6. Rights
 
 Families remove a story themselves from the keeper page. Access, correction and erasure requests go to hello@rawbyte.ie
-and are answered within a month. Removal deletes the recording and photos from storage; a copy already given to the NFC
-is removed on request to them.
+and are answered within a month. Removal deletes the recording and photos from storage.
 
 ### 7. Sign-off
 
@@ -91,8 +90,7 @@ A one-page agreement a principal can sign. **Draft.**
 1. **What the school does.** Lets pupils take part in Meitheal 2027 as a class project; sends home the parents' note
    (meitheal2027.ie/schools); nominates the teacher who reviews the class's stories.
 2. **What Meitheal 2027 does.** Runs the website and app free of charge; holds the stories, recordings and photographs
-   under the consent given by each family; publishes nothing until a person has read it; offers the collection to the
-   National Folklore Collection; removes any story on request.
+   under the consent given by each family; publishes nothing until a person has read it; removes any story on request.
 3. **The teacher's account.** Is used only by the named teacher to review that class's stories, and is disabled when the
    teacher leaves the class or the school asks.
 4. **Data.** Meitheal 2027 is the controller of the stories and the accounts. It collects only what is in the DPIA

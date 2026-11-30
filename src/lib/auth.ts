@@ -91,7 +91,7 @@ export async function sendLoginLink(email: string, invite?: { by: string; role: 
   const link = `${site()}/desk/login?t=${token}`;
   const what = u.role === "teacher" ? "approve your class's stories" : u.role === "reader" ? "read stories for your county" : "run the reading desk";
   const head = invite ? `${invite.by} has asked you to ${what} on Meitheal 2027 (${invite.scope}).` : `Here is your link to the Meitheal 2027 reading desk.`;
-  const text = `${head}\n\nSign in (the link works once, for 15 minutes):\n${link}\n\nIf it has run out, ask for a new one at ${site()}/desk.\n\nMeitheal 2027: the Schools' Collection, done again.`;
+  const text = `${head}\n\nSign in (the link works once, for 15 minutes):\n${link}\n\nIf it has run out, ask for a new one at ${site()}/desk.\n\nMeitheal 2027: children collect their elders' stories, as in 1937.`;
   const html = `<p>${escapeHtml(head)}</p><p><a href="${link}"><b>Sign in to the reading desk</b></a></p><p style="color:#6b6457">The link works once, for 15 minutes. If it has run out, ask for a new one at <a href="${site()}/desk">${site().replace(/^https?:\/\//, "")}/desk</a>.</p>`;
   await sendMail({ to: u.email, subject: invite ? "You're invited to the Meitheal 2027 reading desk" : "Your Meitheal 2027 sign-in link", text, html });
   return true;
